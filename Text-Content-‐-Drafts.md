@@ -6,4 +6,4 @@ Welcome to the python-100 wiki! This is where Reid is story early drafts of text
 * Control Flow
 * Functions
 * [Error Handling](https://github.com/Code-the-Dream-School/python-100/wiki/1.4-Error-Handling)
-* Basic Debugging
+* [Debugging](https://www.fullstackpython.com/debugging.html)
